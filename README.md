@@ -1,3 +1,13 @@
+# Web Minimalista
+
+<p align="center">
+  <a href="https://github.com/Manuelklk03/Web-Minimalista-BootCamp/actions/workflows/ci.yml"><img src="https://github.com/Manuelklk03/Web-Minimalista-BootCamp/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI" /></a>
+  <img src="https://img.shields.io/badge/Licencia-Sin%20especificar-666666?style=flat-square" alt="Licencia sin especificar" />
+  <img src="https://img.shields.io/badge/HTML-Sitio%20est%C3%A1tico-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML · Sitio estático" />
+</p>
+
+Web estática creada en el bootcamp. El repositorio incluye ESLint y una comprobación automatizada con GitHub Actions.
+
 ## Descripción
 
 Proyecto realizado como práctica de HTML y CSS a partir de un diseño de Figma.
